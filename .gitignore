@@ -1,0 +1,22 @@
+# macOS / editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Node and package tools
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary/local artifacts
+*.log
+*.pem
+standup_reminder_repo_digest.txt
+
+# Environment/config
+.env
+
+# Build artifacts
+/dist/
+/build/

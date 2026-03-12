@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Standup Reminder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Standup Reminder</h1>
+      <div class="toggle-container">
+        <label class="switch">
+          <input type="checkbox" id="activeToggle">
+          <span class="slider round"></span>
+        </label>
+        <span id="statusText">Active</span>
+      </div>
+    </header>
+
+    <div id="countdownContainer" class="countdown-container">
+      <span class="countdown-label">Next reminder in:</span>
+      <span id="countdown" class="countdown-time">--:--</span>
+    </div>
+
+    <main>
+      <div class="info-link-container">
+        <a href="info.html" target="_blank" class="info-link">✨ Features & reminders</a>
+      </div>
+      <div class="setting-group">
+        <label for="interval">Remind me every</label>
+        <select id="interval">
+          <option value="15">15 Minutes</option>
+          <option value="30">30 Minutes</option>
+          <option value="45">45 Minutes</option>
+          <option value="60">60 Minutes</option>
+          <option value="custom">Custom</option>
+        </select>
+        <div id="customIntervalContainer" class="hidden">
+          <input type="number" id="customInterval" min="1" placeholder="Minutes">
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label for="breakDuration">Break Duration (mins)</label>
+        <input type="number" id="breakDuration" min="1" value="1">
+      </div>
+
+      <div class="setting-group">
+        <label>Notification Style</label>
+        <div class="radio-group">
+          <label class="radio-card">
+            <input type="radio" name="mode" value="voice" checked>
+            <div class="card-content">
+              <span class="icon">🗣️</span>
+              <span>Voice</span>
+            </div>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="mode" value="text">
+            <div class="card-content">
+              <span class="icon">💬</span>
+              <span>Text</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button id="saveBtn" class="primary-btn compact-btn">Save</button>
+        <button id="testBtn" class="secondary-btn compact-btn">Test</button>
+      </div>
+      <div id="saveFeedback" class="feedback hidden">Saved! ✓</div>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
